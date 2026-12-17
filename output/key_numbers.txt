@@ -1,0 +1,55 @@
+L lag correlations (lag in years: r, n): 0: 0.13 (20); 1: 0.36 (19); 2: 0.61 (18); 3: 0.70 (17); 4: 0.74 (16); 5: 0.62 (15); 6: 0.35 (14); 7: 0.22 (13); 8: -0.07 (12)
+L best lag 4 years (r = 0.74, n = 16); the lag is chosen from the data, so this is the best of nine tries
+L correlations of year-on-year changes by lag: 0: 0.22; 1: 0.10; 2: 0.34; 3: 0.10; 4: 0.46; 5: 0.26; 6: -0.53; 7: 0.14; 8: -0.15
+W average of outline units 2 to 5 years earlier: levels r = 0.84, year-on-year changes r = 0.71 (p = 0.005; 95% interval 0.28 to 0.90), n = 15 (2011-12 to 2025-26)
+W windows tried: 30; rank of the 2-5 window by levels r: 2; by changes r: 3; best by levels: lags 2-6 (r = 0.85); best by changes: lags 0-5 (r = 0.75)
+W line: net additions = 51,741 + 0.92 x average outline units; R-squared 0.71; typical error 21,675; prediction for 2025-26 168,414 (actual 203,688)
+W predictions: 2026-27 157,555; 2027-28 172,249
+W null simulation (2,000 runs of two unrelated series, best of all 30 windows): chance of a change correlation of 0.71 or more: 5.7% (persistence 0.83, estimated from net additions) and 5.8% (persistence 0.95)
+W on the 2 to 5 year window the 2025 rise in outline units adds about 22,715 a year from 2027-28 and about 51,652 in total by 9 July 2029
+V outline units fell 64% from their 2014 peak to 2024; net additions fell 18% from their 2019-20 peak to 2025-26; typical yearly change (sd of log changes): outline 0.27, net additions 0.11
+P outline units peak: 254,939 in 2014; low: 91,160 in 2010; 2025: 190,209
+P net additions peak: 248,591 in 2019-20; 2024-25: 208,824; 2025-26 (final): 203,688; falls every year since 2021-22: TRUE
+P years between the two peaks: 5
+P outline units 2024 -> 2025: 91,784 -> 190,209 (+107.2%)
+M model (lag 4): net additions = 86,389 + 0.69 x outline units; R-squared 0.55; typical error (residual standard error) 28,584; n = 16 (outline years 2006-2021)
+M projection 2026-27: 172,292 (80% range 131,682 to 212,903)
+M projection 2027-28: 167,021 (80% range 126,000 to 208,041)
+M projection 2028-29: 150,030 (80% range 107,240 to 192,819)
+M projection 2029-30: 218,275 (80% range 178,173 to 258,377)
+M test on 2024-25: fitted on outline years to 2019 (n = 14) predicts 176,576; actual 208,824 (miss 32,248)
+M full-sample fit for 2024-25: 182,656 (miss 26,168)
+M leave-one-out average miss (root mean square): 30,177
+M lag 3: r = 0.70; projected 2026-27 166,241, 2027-28 149,708, 2028-29 216,111
+M lag 4: r = 0.74; projected 2026-27 172,292, 2027-28 167,021, 2028-29 150,030
+M lag 5: r = 0.62; projected 2026-27 182,317, 2027-28 180,872, 2028-29 176,720
+M fit from 2010 only: r = 0.94 (n = 12); projected 2026-27 198,790, 2027-28 195,491, 2028-29 184,857
+M correlation of year-on-year changes at lag 4: 0.46 (n = 15; p = 0.09; 95% interval -0.07 to 0.79)
+M correlation of levels at lag 4: 95% interval 0.39 to 0.90
+B break check: with a shift for outline years from 2010 R-squared is 0.98 (against 0.55); shift 65,534; Chow test F = 116.4, p = 1.4e-08
+B fit from 2010 only: net additions = 145,027 + 0.43 x outline units; R-squared 0.89; residuals of the single line for outline years 2006-2009: -36,574, -52,740, -36,523, -39,800
+S null simulation (5,000 runs of two unrelated series): chance of a correlation of 0.74 or more at some lag 0-8: 11.6% (persistence 0.83, estimated from net additions) and 17.9% (persistence 0.95); at lag 4 alone: 2.5% and 5.0%
+S autocorrelation of the lag-4 model's residuals: 0.64 (errors carry over from year to year, so the textbook prediction interval is too narrow)
+R real-time test for 2019-20 to 2025-26 (four years ahead): average miss model 58,592; average miss if delivery stayed at its last known level 26,273; model was below actual in 7 of 7 years
+R real-time detail: 2019-20 actual 248,591 model 112,132 held 195,534; 2020-21 actual 217,754 model 175,241 held 223,234; 2021-22 actual 234,462 model 219,643 held 228,170; 2022-23 actual 234,292 model 208,273 held 247,766; 2023-24 actual 221,409 model 209,073 held 248,591; 2024-25 actual 208,824 model 174,993 held 217,754; 2025-26 actual 203,688 model 166,148 held 234,462
+R full-sample fit for 2025-26: 174,126 against actual 203,688 (29,562 below)
+G permissions lag correlations (lag: levels r, changes r, n): 0: 0.89, 0.65 (17); 1: 0.95, 0.39 (16); 2: 0.91, 0.41 (15); 3: 0.78, 0.29 (14); 4: 0.56, -0.09 (13); 5: 0.29, 0.12 (12)
+G permissions averaged 314,500 a year in 2016-2021 against net additions of 233,330 a year in 2016-17 to 2021-22
+F forecast test, target years 2021-22 to 2025-26: 1 yr ahead, Warwick outline proposals: model miss 49,483, simple rule miss 11,224, ratio 4.41, average bias -47,344 (fit on at least 14 years); 1 yr ahead, Glenigan permissions: model miss 14,142, simple rule miss 11,224, ratio 1.26, average bias -10,852 (fit on at least 11 years); 2 yr ahead, Warwick outline proposals: model miss 53,187, simple rule miss 17,923, ratio 2.97, average bias -51,273 (fit on at least 12 years); 2 yr ahead, Glenigan permissions: model miss 17,471, simple rule miss 17,923, ratio 0.97, average bias 9,388 (fit on at least 9 years); 3 yr ahead, Warwick outline proposals: model miss 43,560, simple rule miss 19,944, ratio 2.18, average bias -42,277 (fit on at least 10 years); 3 yr ahead, Glenigan permissions: model miss 44,294, simple rule miss 19,944, ratio 2.22, average bias 39,005 (fit on at least 7 years); 4 yr ahead, Warwick outline proposals: model miss 26,843, simple rule miss 19,934, ratio 1.35, average bias -24,909 (fit on at least 8 years); 4 yr ahead, Glenigan permissions: model miss 95,553, simple rule miss 19,934, ratio 4.79, average bias 85,866 (fit on at least 5 years)
+F outline only, target years 2019-20 to 2025-26: ratios by horizon 1 yr 3.10; 2 yr 2.36; 3 yr 2.10; 4 yr 2.23
+T target 1,500,000; delivered to 13 December 2026: 492,600 (MHCLG, 17 December 2026); still to build: 1,007,400
+T rate needed per year to 31 March 2029: 438,261; to 9 July 2029: 391,588
+T net additions / Savills completions: 2022-23 1.104, 2023-24 1.114, 2024-25 1.096, 2025-26 1.078; average 1.098; Savills average converted: 183,880 a year
+T sensitivity, total by 31 March 2029: lag 3 908,018; lag 5 904,633; fit from 2010 932,303
+T sensitivity, total by 9 July 2029: lag 3 967,227; lag 5 949,383; fit from 2010 994,651
+T total by 31 March 2029: model 861,087 (80% range 765,149 to 957,026); Savills converted 915,272; shortfall against 1,500,000: model 638,913, Savills 584,728
+T total by 9 July 2029: model 920,889 (80% range 813,963 to 1,027,814); Savills converted 965,650; shortfall against 1,500,000: model 579,111, Savills 534,350
+H Held at the 2025-26 level (203,688 a year): total by 31 March 2029 960,803; by 9 July 2029 1,016,608; shortfall by 9 July 2029 483,392
+H Held at the 2024-25 level (208,824 a year): total by 31 March 2029 972,609; by 9 July 2029 1,029,821; shortfall by 9 July 2029 470,179
+H Held at the 2022-23 level (234,292 a year): total by 31 March 2029 1,031,151; by 9 July 2029 1,095,340; shortfall by 9 July 2029 404,660
+H model total by 9 July 2029 includes 59,801 from the 100 days of 2029-30 (rate 218,275 a year, from the 2025 outline units)
+H EPC estimate for 2025-26 was 196,900 against a final 203,688 (+3.4%); the same revision on the 137,900 estimated for 1 April to 13 December 2026 would add about 4,754
+C published / Housing Pipeline by year: 2022 1.676, 2023 1.430, 2024 1.473, 2025 1.128; average gap 42.6%
+C 2024 -> 2025 change: Housing Pipeline +107.2%; published +58.7%
+P fan, k-year changes in net additions since 2000-01 applied to 203,688: 2026-27: 10th-90th 182,640 to 226,046, lowest 161,453, highest 252,415 (fastest rise 2013-14 to 2014-15); 2027-28: 10th-90th 174,946 to 254,261, lowest 132,008, highest 279,506 (fastest rise 2013-14 to 2015-16); 2028-29: 10th-90th 160,937 to 263,696, lowest 125,196, highest 319,102 (fastest rise 2013-14 to 2016-17); 2029-30: 10th-90th 145,567 to 286,273, lowest 128,286, highest 348,134 (fastest rise 2012-13 to 2016-17)
+P totals by 9 July 2029: held at latest 1,016,608; 10th pct 922,885; 90th pct 1,156,569; steepest fall 833,085; fastest rise ever 1,262,040; shortfall at fastest rise 237,960; at 90th pct 343,431
